@@ -154,7 +154,10 @@ export default function BookingBar() {
   const [tripType, setTripType] = useState('oneway')
   const [fromCode, setFromCode] = useState('DAC')
   const [toCode, setToCode] = useState('DXB')
-  const [depDate, setDepDate] = useState('2026-11-26')
+ // const [depDate, setDepDate] = useState('2026-11-26')
+  const [depDate, setDepDate] = useState(
+  new Date().toLocaleDateString('en-CA')
+);
   const [retDate, setRetDate] = useState('2026-12-10')
   const [pax, setPax] = useState(1)
   const [cabin, setCabin] = useState('Economy')
