@@ -158,7 +158,10 @@ export default function BookingBar() {
   const [depDate, setDepDate] = useState(
   new Date().toLocaleDateString('en-CA')
 );
-  const [retDate, setRetDate] = useState('2026-12-10')
+  //const [retDate, setRetDate] = useState('2026-12-10')
+  const [retDate, setRetDate] = useState(
+  new Date().toLocaleDateString('en-CA')
+);
   const [pax, setPax] = useState(1)
   const [cabin, setCabin] = useState('Economy')
   const [paxOpen, setPaxOpen] = useState(false)
